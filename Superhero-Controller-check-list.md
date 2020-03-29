@@ -3,16 +3,16 @@
 * any correct data
 * caps strings
 ### testcase  
-given: 
-hero'sdata 
-when:  
+**given:**  
+hero'sdata  
+**when:**  
 send post request  
-then:  
+**then:**  
 recive response code 200 and body with hero's data pls id  
-and  
-when: 
+**and**  
+**when:** 
 send get request with id from response  
-then:  
+**then:**  
 recieve response code 200 and body with hero's data
 
 ### fail
