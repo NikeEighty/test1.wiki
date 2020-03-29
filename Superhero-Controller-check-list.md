@@ -1,0 +1,49 @@
+# ## post
+## ### success
+any correct data
+caps strings
+### ### testcase
+given:
+hero'sdata
+when:
+send post request
+then:
+recive response code 200 and body with hero's data pls id
+and
+when:
+send get request with id from response
+then:
+recieve response code 200 and body with hero's data
+
+## ### fail
+fullName -- no, empty, big, 
+city -- no, empty, big
+gender -- no, empty, big, incorrect
+birthdata -- no, empty, big, incorrect
+mainSkill -- no, empty, big
+fone--no, em[ty, big, incorrect
+### ### testcase
+given:
+hero'sdata
+when:
+send post request
+then:
+recive response code 200 and body with hero's data pls id
+and
+when:
+send get request with id from response
+then:
+recieve response code 200 and body with hero's data
+
+## perfomance
+100, 1000... heroes
+time for posting first andlast
+
+## other
+id filed
+additional field
+
+# get
+# pu
+# delete
+# getall
