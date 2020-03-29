@@ -21,3 +21,25 @@ Error:
   "code": "BAD_REQUEST"  
 }
 
+### 2.Можно добавить запись с пустым fllName
+**отправить запрос**  
+curl -X POST "https://superhero.qa-test.csssr.com/superheroes" -H "accept: */*" -H "Content-Type: application/json" -d "{ \"birthDate\": \"2019-02-21\", \"city\": \"New York\", \"fullName\": \"\", \"gender\": \"M\", \"mainSkill\": \"Warior\", \"phone\": \"+74998884433\"}"  
+**возвращается**  
+code200  
+{  
+  "id": 662,  
+  "fullName": "",  
+  "birthDate": "2019-02-21",  
+  "city": "New York",  
+  "mainSkill": "Warior",  
+  "gender": "M",  
+  "phone": null  
+}  
+**ожидалось**  
+code 403  
+Error:  
+{  
+  "message": "Incorrect request data",  
+  "code": "BAD_REQUEST"  
+}
+
