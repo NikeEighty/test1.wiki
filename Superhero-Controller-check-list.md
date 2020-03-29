@@ -3,25 +3,17 @@
 * any correct data
 * caps strings
 ### testcase example  
+**scenario:** As sperheroes major I want add new superhero  
 **given:**  
-hero'sdata  
-{  
-  "birthDate": "2008-01-09",  
-  "city": "New York",  
-  "fullName": "Iron Man",  
-  "gender": "M",  
-  "mainSkill": "Warior",  
-  "phone": "+12121234567"  
-}  
+hero'sdata json  
 **when:**  
 send post request  
 **then:**  
-recive response code 200 and body with hero's data pls id  
-**and**  
-**when:** 
-send get request with id from response  
-**then:**  
-recieve response code 200 and body with hero's data
+recive response code 200  
+and  
+respons body contains hero's data  
+and  
+response body contains hero's id  
 
 ### fail
 * fullName -- no, empty, big
@@ -31,18 +23,18 @@ recieve response code 200 and body with hero's data
 * mainSkill -- no, empty, big
 * fone--no, em[ty, big, incorrect
 * bad json
-### testcase
-given:
-hero'sdata
-when:
-send post request
-then:
-recive response code 200 and body with hero's data pls id
-and
-when:
-send get request with id from response
-then:
-recieve response code 200 and body with hero's data
+### testcase example  
+**scenario:** As sperheroes major I want recive error when try to add new superhero, but data does not contain fullName parameter  
+given:  
+hero'sdata  
+when:  
+send post request  
+then:  
+recive response code 403  
+and  
+response body message is Incorrectrequestdata  
+and  
+response body code is BAD_REQEST
 
 ## perfomance
 100, 1000... heroes
