@@ -47,3 +47,5 @@ additional field
 # pu
 # delete
 # getall
+
+[Bug list](https://github.com/NikeEighty/test1/wiki/Superhero-Controller-bugs)
