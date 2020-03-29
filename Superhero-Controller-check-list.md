@@ -22,6 +22,7 @@ recieve response code 200 and body with hero's data
 * birthdata -- no, empty, big, incorrect
 * mainSkill -- no, empty, big
 * fone--no, em[ty, big, incorrect
+* bad json
 ### testcase
 given:
 hero'sdata
