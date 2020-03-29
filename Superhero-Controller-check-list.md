@@ -2,9 +2,17 @@
 ### success
 * any correct data
 * caps strings
-### testcase  
+### testcase example  
 **given:**  
 hero'sdata  
+{  
+  "birthDate": "2008-01-09",  
+  "city": "New York",  
+  "fullName": "Iron Man",  
+  "gender": "M",  
+  "mainSkill": "Warior",  
+  "phone": "+12121234567"  
+}  
 **when:**  
 send post request  
 **then:**  
