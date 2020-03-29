@@ -1,7 +1,7 @@
-## post
+# post
 ### success
-any correct data
-caps strings
+* any correct data
+* caps strings
 ### testcase
 given:
 hero'sdata
@@ -16,12 +16,12 @@ then:
 recieve response code 200 and body with hero's data
 
 ### fail
-fullName -- no, empty, big, 
-city -- no, empty, big
-gender -- no, empty, big, incorrect
-birthdata -- no, empty, big, incorrect
-mainSkill -- no, empty, big
-fone--no, em[ty, big, incorrect
+* fullName -- no, empty, big
+* city -- no, empty, big
+* ender -- no, empty, big, incorrect
+* birthdata -- no, empty, big, incorrect
+* mainSkill -- no, empty, big
+* fone--no, em[ty, big, incorrect
 ### testcase
 given:
 hero'sdata
