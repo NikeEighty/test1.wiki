@@ -1,8 +1,8 @@
-# ## post
-## ### success
+## post
+### success
 any correct data
 caps strings
-### ### testcase
+### testcase
 given:
 hero'sdata
 when:
@@ -15,14 +15,14 @@ send get request with id from response
 then:
 recieve response code 200 and body with hero's data
 
-## ### fail
+### fail
 fullName -- no, empty, big, 
 city -- no, empty, big
 gender -- no, empty, big, incorrect
 birthdata -- no, empty, big, incorrect
 mainSkill -- no, empty, big
 fone--no, em[ty, big, incorrect
-### ### testcase
+### testcase
 given:
 hero'sdata
 when:
