@@ -19,7 +19,7 @@ recieve response code 200 and body with hero's data
 * fullName -- no, empty, big
 * city -- no, empty, big
 * ender -- no, empty, big, incorrect
-* birthdata -- no, empty, big, incorrect
+* birthdata -- no, empty, big, incorrect, otherformat
 * mainSkill -- no, empty, big
 * fone--no, em[ty, big, incorrect
 * bad json
