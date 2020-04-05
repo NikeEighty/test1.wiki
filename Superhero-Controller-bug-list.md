@@ -21,7 +21,7 @@ Error:
   "code": "BAD_REQUEST"  
 }
 
-### 2.Можно добавить запись с пустым fllName
+### 2.Можно добавить запись с пустым fullName
 **отправить запрос**  
 curl -X POST "https://superhero.qa-test.csssr.com/superheroes" -H "accept: */*" -H "Content-Type: application/json" -d "{ \"birthDate\": \"2019-02-21\", \"city\": \"New York\", \"fullName\": \"\", \"gender\": \"M\", \"mainSkill\": \"Warior\", \"phone\": \"+74998884433\"}"  
 **возвращается**  
@@ -42,4 +42,10 @@ Error:
   "message": "Incorrect request data",  
   "code": "BAD_REQUEST"  
 }
+
+### 3. Не всегда возвращается успешно созданная запись
+повторяется не стабильно
+POST завершается успешно, но при вызове GET /superheroes новая запись не возвращается.
+Если повторить GET несколько раз, запись возвращается, но общее количество записей при этом отличается на 10.
+С GET /id 
 
